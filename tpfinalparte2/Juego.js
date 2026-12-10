@@ -94,7 +94,7 @@ class Juego {
     }
   }
 
-  crearGuardias() //dependiendo el resultado de la variable del for va hacer la posX de guardia
+  crearGuardias() 
   {
     this.guardias = [];
     for (let i = 0; i < 4; i++) {
@@ -110,9 +110,9 @@ class Juego {
   }
 
   detectarColisiones() {
-    for (let i = 0; i < this.guardias.length; i++)//si este guardia se superpuso entonces ejecuta si "si no verifica si ell siguente guardia si se superpuso asi con los 4 
+    for (let i = 0; i < this.guardias.length; i++)
     {
-      let guardia = this.guardias[i];// i del for no del indice//"el for recorre el arreglo de guardias para saber si ese guardia con determinada posicion se superpone con la del jugador 
+      let guardia = this.guardias[i];
       if (
         guardia.colisiono == false &&
         this.jugador.posX < guardia.posX + guardia.tam &&
