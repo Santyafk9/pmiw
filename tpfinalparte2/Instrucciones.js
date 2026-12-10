@@ -6,7 +6,7 @@ class Instrucciones {
 
   dibujar() {
     image(this.imagenFondo, 0, 0, 800, 400);
-    fill(255);//por que este fill determina el color del texto ??? y no del fondoo de istrucciones por ej ??
+    fill(255);
     textAlign(CENTER, CENTER);
     textSize(35);
     text("INSTRUCCIONES", 400, 80);
